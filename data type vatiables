@@ -1,0 +1,13 @@
+# Demonstrate basic Python data types
+
+integer_value = 42
+float_value = 3.14
+boolean_value = True
+string_value = "Hello, Python!"
+complex_value = 2 + 5j
+
+print("Integer:", integer_value, "- Type:", type(integer_value))
+print("Float:", float_value, "- Type:", type(float_value))
+print("Boolean:", boolean_value, "- Type:", type(boolean_value))
+print("String:", string_value, "- Type:", type(string_value))
+print("Complex:", complex_value, "- Type:", type(complex_value))

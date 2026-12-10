@@ -1,0 +1,22 @@
+x = 20
+y = 6
+print("Arithmetic Operators:")
+print("Addition (+):", x + y)
+print("subtraction (-):", x - y)
+print("Multiplication (*):", x * y)
+print("Division (/):", x / y)
+print("Modulus (%):", x % y)
+
+print("\nRelational Operators:")
+print("Greater than (>):", x > y)
+print("Less than (<):", x < y)
+print("Equal to ( == ):", x == y)
+print("Not equal to ( != ):", x != y)
+
+print("\nLogical Operators:")
+a = True
+b = False
+
+print("AND (and):", a and b)
+print("OR (or):", a or b)
+print("NOT (not):", not a)
